@@ -9,7 +9,7 @@
 
 
 
-      <link rel="stylesheet" href="style.css">
+   
 
 
 </head>
@@ -46,7 +46,6 @@
   <li>مهدی غروی</li>
   <h3 style="text:bold">با تشکر فراوان از استاد باب الحکمی </h3>
 
-    <script  src="index.js"></script>
 
 
 
